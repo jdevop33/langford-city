@@ -1,0 +1,10 @@
+{
+  "name": "langford-city",
+  "version": "1.0.0",
+  "description": "A love letter to Langford, BC - Vancouver Island community appreciation page",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}

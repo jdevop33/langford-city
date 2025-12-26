@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Langford City | Vancouver Island, BC</title>
+  <meta name="description" content="A love letter to Langford, BC - the fastest growing city on Vancouver Island. Community, nature, and opportunity.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0A0A0A',
+            charcoal: '#1C1C1C',
+            gold: '#D4AF37',
+            silver: '#C0C0C0',
+            ivory: '#FFFEF2',
+          },
+          fontFamily: {
+            cinzel: ['Cinzel', 'serif'],
+            inter: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          letterSpacing: {
+            luxury: '0.1em',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base styles */
+    body {
+      background-color: #0A0A0A;
+      color: #FFFFFF;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Headlines: Cinzel, ALL CAPS, letter-spacing 0.1em */
+    .headline {
+      font-family: 'Cinzel', serif;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    /* Gold text: NEVER bold */
+    .text-gold {
+      color: #D4AF37;
+      font-weight: 400 !important;
+    }
+
+    /* Subtle gold line accent */
+    .gold-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    }
+
+    /* Card hover effect */
+    .card {
+      background-color: #1C1C1C;
+      transition: all 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 20px rgba(212, 175, 55, 0.1);
+    }
+
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-obsidian/90 backdrop-blur-sm border-b border-charcoal">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="headline text-lg text-gold">Langford</a>
+      <div class="flex gap-8">
+        <a href="#why" class="text-silver hover:text-white transition-colors text-sm tracking-wide">Why Langford</a>
+        <a href="#gems" class="text-silver hover:text-white transition-colors text-sm tracking-wide">Local Gems</a>
+        <a href="#connect" class="text-silver hover:text-white transition-colors text-sm tracking-wide">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col items-center justify-center px-6 pt-20">
+    <div class="max-w-4xl mx-auto text-center">
+
+      <!-- Subtle gold line above -->
+      <div class="gold-line w-32 mx-auto mb-12"></div>
+
+      <!-- Main headline -->
+      <h1 class="headline text-4xl md:text-6xl lg:text-7xl mb-6">
+        <span class="text-gold">Langford</span>
+      </h1>
+
+      <p class="headline text-lg md:text-xl text-silver mb-8 tracking-luxury">
+        Vancouver Island, British Columbia
+      </p>
+
+      <!-- Tagline -->
+      <p class="font-inter text-xl md:text-2xl text-white/80 max-w-2xl mx-auto mb-12 leading-relaxed">
+        Where the mountains meet opportunity. A community that grew up with me,
+        and keeps growing still.
+      </p>
+
+      <!-- Coordinates in mono -->
+      <p class="font-mono text-sm text-gold tracking-wider">
+        48.4500° N, 123.5056° W
+      </p>
+
+      <!-- Subtle gold line below -->
+      <div class="gold-line w-48 mx-auto mt-12"></div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-12 left-1/2 -translate-x-1/2">
+      <a href="#why" class="text-silver hover:text-gold transition-colors">
+        <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Why Langford Section -->
+  <section id="why" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center mb-16">
+        <h2 class="headline text-3xl md:text-4xl text-white mb-4">Why Langford</h2>
+        <div class="gold-line w-24 mx-auto"></div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Card 1 -->
+        <div class="card rounded-lg p-8">
+          <div class="text-gold mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3 class="headline text-lg text-white mb-3">Natural Beauty</h3>
+          <p class="text-silver text-sm leading-relaxed">
+            Goldstream Provincial Park at our doorstep. Salmon runs in autumn,
+            ancient forests year-round. The Malahat as our daily backdrop.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card rounded-lg p-8">
+          <div class="text-gold mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+            </svg>
+          </div>
+          <h3 class="headline text-lg text-white mb-3">Relentless Growth</h3>
+          <p class="text-silver text-sm leading-relaxed">
+            From small town to thriving city. New families, new businesses,
+            new energy. BC's fastest-growing municipality for over a decade.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card rounded-lg p-8">
+          <div class="text-gold mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+          </div>
+          <h3 class="headline text-lg text-white mb-3">Real Community</h3>
+          <p class="text-silver text-sm leading-relaxed">
+            Not a suburb, a destination. Local hockey leagues, community events,
+            neighbours who still wave. Small town heart, city convenience.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Personal note -->
+      <div class="mt-16 max-w-3xl mx-auto text-center">
+        <p class="text-white/70 italic leading-relaxed">
+          "I grew up here. Watched cornfields become condos,
+          trails become transit hubs. But the mountains haven't moved,
+          and neither has the spirit."
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Local Gems Section -->
+  <section id="gems" class="py-24 px-6 bg-charcoal/30">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center mb-16">
+        <h2 class="headline text-3xl md:text-4xl text-white mb-4">Local Gems</h2>
+        <p class="text-silver max-w-xl mx-auto">Places worth knowing</p>
+        <div class="gold-line w-24 mx-auto mt-6"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <!-- Gem 1 -->
+        <div class="card rounded-lg p-6 flex gap-6">
+          <div class="flex-shrink-0 w-16 h-16 rounded bg-obsidian flex items-center justify-center">
+            <span class="font-mono text-gold text-sm">01</span>
+          </div>
+          <div>
+            <h3 class="headline text-base text-white mb-2">Goldstream Park</h3>
+            <p class="text-silver text-sm leading-relaxed">
+              Ancient Douglas firs, salmon spawning grounds, and the 47-meter Niagara Falls.
+              Nature's cathedral, minutes from downtown.
+            </p>
+          </div>
+        </div>
+
+        <!-- Gem 2 -->
+        <div class="card rounded-lg p-6 flex gap-6">
+          <div class="flex-shrink-0 w-16 h-16 rounded bg-obsidian flex items-center justify-center">
+            <span class="font-mono text-gold text-sm">02</span>
+          </div>
+          <div>
+            <h3 class="headline text-base text-white mb-2">Westshore Town Centre</h3>
+            <p class="text-silver text-sm leading-relaxed">
+              The commercial heart. Everything you need without crossing the Malahat.
+              Where the community gathers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Gem 3 -->
+        <div class="card rounded-lg p-6 flex gap-6">
+          <div class="flex-shrink-0 w-16 h-16 rounded bg-obsidian flex items-center justify-center">
+            <span class="font-mono text-gold text-sm">03</span>
+          </div>
+          <div>
+            <h3 class="headline text-base text-white mb-2">Thetis Lake</h3>
+            <p class="text-silver text-sm leading-relaxed">
+              Summer swimming, year-round trails, rope swings and cliff jumps.
+              Where Langford kids become Langford adults.
+            </p>
+          </div>
+        </div>
+
+        <!-- Gem 4 -->
+        <div class="card rounded-lg p-6 flex gap-6">
+          <div class="flex-shrink-0 w-16 h-16 rounded bg-obsidian flex items-center justify-center">
+            <span class="font-mono text-gold text-sm">04</span>
+          </div>
+          <div>
+            <h3 class="headline text-base text-white mb-2">Starlight Stadium</h3>
+            <p class="text-silver text-sm leading-relaxed">
+              Home of Pacific FC. Professional soccer on the Island.
+              A symbol of how far we've come.
+            </p>
+          </div>
+        </div>
+
+        <!-- Gem 5 -->
+        <div class="card rounded-lg p-6 flex gap-6">
+          <div class="flex-shrink-0 w-16 h-16 rounded bg-obsidian flex items-center justify-center">
+            <span class="font-mono text-gold text-sm">05</span>
+          </div>
+          <div>
+            <h3 class="headline text-base text-white mb-2">Bear Mountain</h3>
+            <p class="text-silver text-sm leading-relaxed">
+              World-class golf, hiking trails with ocean views.
+              Where the westshore touches the sky.
+            </p>
+          </div>
+        </div>
+
+        <!-- Gem 6 -->
+        <div class="card rounded-lg p-6 flex gap-6">
+          <div class="flex-shrink-0 w-16 h-16 rounded bg-obsidian flex items-center justify-center">
+            <span class="font-mono text-gold text-sm">06</span>
+          </div>
+          <div>
+            <h3 class="headline text-base text-white mb-2">Florence Lake</h3>
+            <p class="text-silver text-sm leading-relaxed">
+              Quiet mornings, paddleboards at sunset. The locals' secret
+              that isn't much of a secret anymore.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+
+        <div>
+          <p class="font-mono text-3xl md:text-4xl text-gold mb-2">46K+</p>
+          <p class="text-silver text-sm">Population</p>
+        </div>
+
+        <div>
+          <p class="font-mono text-3xl md:text-4xl text-gold mb-2">1892</p>
+          <p class="text-silver text-sm">Founded</p>
+        </div>
+
+        <div>
+          <p class="font-mono text-3xl md:text-4xl text-gold mb-2">40km²</p>
+          <p class="text-silver text-sm">Area</p>
+        </div>
+
+        <div>
+          <p class="font-mono text-3xl md:text-4xl text-gold mb-2">#1</p>
+          <p class="text-silver text-sm">Growth in BC</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Connect Section -->
+  <section id="connect" class="py-24 px-6 bg-charcoal/30">
+    <div class="max-w-3xl mx-auto text-center">
+
+      <h2 class="headline text-3xl md:text-4xl text-white mb-4">Connect</h2>
+      <div class="gold-line w-24 mx-auto mb-8"></div>
+
+      <p class="text-silver mb-8 leading-relaxed">
+        This page is a personal appreciation project. For official city information,
+        visit the City of Langford's official resources.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="https://www.langford.ca" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 px-6 py-3 border border-gold text-gold hover:bg-gold hover:text-obsidian transition-colors rounded">
+          <span class="text-sm tracking-wide">Official City Website</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+          </svg>
+        </a>
+        <a href="https://www.westshore.bc.ca" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 px-6 py-3 border border-silver/30 text-silver hover:border-silver hover:text-white transition-colors rounded">
+          <span class="text-sm tracking-wide">Westshore Chamber</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-charcoal">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+        <div class="text-center md:text-left">
+          <p class="headline text-gold text-sm mb-1">Langford City</p>
+          <p class="text-silver text-xs">A community appreciation project</p>
+        </div>
+
+        <div class="gold-line w-24 md:hidden"></div>
+
+        <div class="text-center md:text-right">
+          <p class="text-silver text-xs mb-1">Part of the JPanda Network</p>
+          <p class="font-mono text-xs text-gold">langfordcity.com</p>
+        </div>
+
+      </div>
+
+      <div class="gold-line w-full mt-8 mb-6"></div>
+
+      <p class="text-center text-silver/50 text-xs">
+        Made with genuine appreciation for my hometown.
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+</html>
